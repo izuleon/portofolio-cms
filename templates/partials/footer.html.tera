@@ -1,0 +1,5 @@
+<footer class="site-footer py-4 text-center small">
+  <div class="container">
+    <div>{{ footer }}</div>
+  </div>
+</footer>

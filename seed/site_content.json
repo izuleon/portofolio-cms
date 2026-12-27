@@ -1,0 +1,202 @@
+{
+  "brand": {
+    "name": "STUDIO NAME",
+    "sub": "PORTFOLIO & CREATIVE STUDIO"
+  },
+  "hero": {
+    "eyebrow": "Creative Direction & Visual Studio (City, Country)",
+    "title_line1": "STUDIO",
+    "title_line2": "NAME",
+    "tagline": "Crafted Visual Stories",
+    "description": "A clean, customizable portfolio template for studios, photographers, designers, and independent creatives. Replace this copy in the admin editor with your own story.",
+    "primary_cta_text": "Explore Selected Works",
+    "primary_cta_link": "#work",
+    "secondary_cta_text": "Get in Touch",
+    "secondary_cta_link": "#contact",
+    "image": "/static/shared/img/sample-portrait.svg"
+  },
+  "sections": [
+    {
+      "id": "about",
+      "section_type": "about",
+      "nav_label": "About",
+      "label": "About Us",
+      "title": "A clear headline that summarizes what your studio does and who you work with.",
+      "lead": "",
+      "paragraphs": [
+        "Use this section to introduce your background, approach, and the kind of work you focus on. Keep it concise and grounded in what matters most to your clients.",
+        "Every section on this page can be edited, reordered, or replaced directly from the built-in admin panel without touching code."
+      ],
+      "process_label": "How We Work",
+      "process_title": "Our Process",
+      "process": [
+        {
+          "num": "01",
+          "title": "Discovery",
+          "description": "Understanding your goals, audience, and project scope through an initial briefing and reference review."
+        },
+        {
+          "num": "02",
+          "title": "Concept & Planning",
+          "description": "Translating the brief into a clear creative direction, timeline, and production plan."
+        },
+        {
+          "num": "03",
+          "title": "Production",
+          "description": "Executing the work with care and consistency, keeping communication open at every milestone."
+        },
+        {
+          "num": "04",
+          "title": "Delivery & Review",
+          "description": "Refining final deliverables based on feedback and preparing assets ready for launch."
+        }
+      ],
+      "work_categories": [],
+      "works": [],
+      "services": []
+    },
+    {
+      "id": "work",
+      "section_type": "works",
+      "nav_label": "Work",
+      "label": "Selected Works",
+      "title": "Work & Portfolio",
+      "lead": "Select any project to open a detailed view covering context, visual approach, and deliverables.",
+      "paragraphs": [],
+      "process_label": "",
+      "process_title": "",
+      "process": [],
+      "work_categories": [
+        {
+          "id": "all",
+          "label": "All Projects"
+        },
+        {
+          "id": "editorial",
+          "label": "Editorial & Campaign"
+        },
+        {
+          "id": "portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "commercial",
+          "label": "Commercial & Event"
+        }
+      ],
+      "works": [
+        {
+          "id": "sample-campaign-project",
+          "category": "editorial",
+          "tag": "Campaign",
+          "title": "Sample Campaign Project",
+          "summary": "A placeholder campaign case study demonstrating card layout, category filtering, and modal detail view.",
+          "cover_image": "/static/shared/img/sample-landscape.svg",
+          "modal_image": "/static/shared/img/sample-landscape.svg",
+          "modal_images": [],
+          "details": "Replace this description with the full story behind your project, including goals, challenges, and outcomes.\n\nYou can also link to an external write-up or press feature here.",
+          "approach": "Describe your creative direction, lighting or design system, and production choices.",
+          "deliverables": "Key visuals, print assets, digital campaign kit",
+          "year": "2026",
+          "client": "Example Client A"
+        },
+        {
+          "id": "sample-portrait-series",
+          "category": "portrait",
+          "tag": "Portrait Series",
+          "title": "Sample Portrait Series",
+          "summary": "A vertical portrait placeholder showcasing how 4:5 imagery adapts in the grid and detail page.",
+          "cover_image": "/static/shared/img/sample-portrait.svg",
+          "modal_image": "/static/shared/img/sample-portrait.svg",
+          "modal_images": [],
+          "details": "Use this entry to highlight a personal branding shoot, editorial portrait series, or character study.",
+          "approach": "Minimal framing, natural tones, and consistent styling across subjects.",
+          "deliverables": "Editorial portrait library, high-resolution selects",
+          "year": "2026",
+          "client": "Example Client B"
+        },
+        {
+          "id": "sample-documentary-story",
+          "category": "editorial",
+          "tag": "Documentary",
+          "title": "Sample Documentary Story",
+          "summary": "Long-form visual storytelling placeholder highlighting location work and narrative structure.",
+          "cover_image": "/static/shared/img/sample-landscape.svg",
+          "modal_image": "/static/shared/img/sample-landscape.svg",
+          "modal_images": [],
+          "details": "Share the background of the community, brand, or space documented in this project.",
+          "approach": "Observational coverage blending ambient light with intentional composition.",
+          "deliverables": "Documentary archive, publication selects, exhibition prints",
+          "year": "2025",
+          "client": "Example Client C"
+        },
+        {
+          "id": "sample-event-coverage",
+          "category": "commercial",
+          "tag": "Event & Institutional",
+          "title": "Sample Event Coverage",
+          "summary": "Example project entry for conferences, launches, or institutional documentation.",
+          "cover_image": "/static/shared/img/sample-landscape.svg",
+          "modal_image": "/static/shared/img/sample-portrait.svg",
+          "modal_images": [],
+          "details": "Summarize the event schedule, key moments captured, and how the images were delivered and used.",
+          "approach": "Fast-moving documentary coverage paired with an on-site portrait corner for speakers and guests.",
+          "deliverables": "Event photo archive, speaker portraits, social media selects",
+          "year": "2025",
+          "client": "Example Client D"
+        }
+      ],
+      "services": []
+    },
+    {
+      "id": "services",
+      "section_type": "services",
+      "nav_label": "Services",
+      "label": "Services",
+      "title": "What We Offer",
+      "lead": "Outline your core services, packages, or capabilities so prospective clients know how to work with you.",
+      "paragraphs": [],
+      "process_label": "",
+      "process_title": "",
+      "process": [],
+      "work_categories": [],
+      "works": [],
+      "services": [
+        {
+          "num": "01",
+          "title": "Service One",
+          "description": "Short description of your first core offering and who it is best suited for."
+        },
+        {
+          "num": "02",
+          "title": "Service Two",
+          "description": "Short description of your second offering, deliverables, or typical format."
+        },
+        {
+          "num": "03",
+          "title": "Service Three",
+          "description": "Short description of your third offering for teams, brands, or institutions."
+        },
+        {
+          "num": "04",
+          "title": "Service Four",
+          "description": "Short description of your fourth offering, custom commissions, or retainers."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "label": "Contact",
+    "title": "Let's Connect",
+    "lead": "Reach out to discuss your project brief, timeline, and availability.",
+    "cta_text": "Get in Touch",
+    "cta_link": "mailto:hello@example.com",
+    "location": "City, Country",
+    "phone_display": "+1 (555) 010-0000",
+    "phone_link": "tel:+15550100000",
+    "email": "hello@example.com",
+    "instagram_handle": "@yourstudio",
+    "instagram_link": "https://example.com"
+  },
+  "footer": "© 2026 Studio Name — Portfolio & Creative Studio."
+}

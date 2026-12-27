@@ -1,0 +1,52 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Legacy SQLite (kept only for the one-time cutover / export-sqlite)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Secrets / machine-local config — never commit
+.env
+.test
+vps.config.yaml
+
+# Runtime output
+/logs/
+/backups/
+/test-results/
+
+# Uploads are runtime data: they live only on the server and in backups
+# (`cargo xtask backup`, see context/backup-and-restore.md), never in git.
+# `cargo xtask deploy` snapshots uploads/ around `git merge` so no commit
+# can delete live images.
+/uploads/*
+!/uploads/.gitkeep
+/uploads/originals/
+/uploads/variants/
+
+# Playwright
+/e2e/node_modules/
+/e2e/test-results/
+/e2e/playwright-report/
+/e2e/screenshots-after/
+
+# Editors / local tools
+.gemini/
+.idea/
+.vscode/
+
+# Local planning / working docs
+/docs/
+
+# Zed agents
+/.agents/
+
+# CI config is kept locally only until a CI service is set up
+/.github/
+# Extra per-target VPS configs (e.g. vps.proper.yaml)
+vps.*.yaml
